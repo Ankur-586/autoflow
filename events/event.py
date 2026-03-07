@@ -17,6 +17,8 @@ class Event:
     timestamp: datetime = field(default_factory=lambda: datetime.now(timezone.utc))
     
     """
+    https://docs.python.org/3/library/dataclasses.html
+    
     Field: timestamp
     ==========================
     Use default_factory with a callable to ensure a fresh timestamp
